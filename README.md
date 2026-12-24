@@ -138,5 +138,5 @@ outputs/demo/    reproducible demo assets + ablations.md (WAVs gitignored)
 
 ## Team & license
 
-Sophia Ren (Stanford) — solo, with AI pair-programming disclosed above.
+Sophia Ren (Stanford).
 MIT licensed (see [LICENSE](LICENSE)).

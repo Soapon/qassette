@@ -24,3 +24,4 @@ outputs/demo/*
 !outputs/demo/memory_0200us_hahn.wav
 !outputs/demo/dephasing_coherent_hahn.wav
 !outputs/demo/dephasing_memoryless_hahn.wav
+.claude/
